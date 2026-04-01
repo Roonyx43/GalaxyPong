@@ -1,3 +1,5 @@
+vel = 2
 randomise()
-speed = 2;
-direction = choose(15, 45, 75, 105, 135, 165, 195, 225, 255, 285, 315, 345)
+direction = choose(25,125,225,325)
+x_inicial = x
+y_inicial = y
