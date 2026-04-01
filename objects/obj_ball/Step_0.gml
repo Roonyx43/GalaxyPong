@@ -1,4 +1,5 @@
 if (global.pause){
+	speed = 0
 	return
 }
 
